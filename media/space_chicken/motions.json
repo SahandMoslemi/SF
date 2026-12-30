@@ -1,0 +1,49 @@
+{
+ "character": "space_chicken",
+ "motions": [
+  {
+   "name": "idle",
+   "frames": 62,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/space_chicken_idle.png",
+   "columns": 8,
+   "rows": 8,
+   "cell": 256
+  },
+  {
+   "name": "walk",
+   "frames": 22,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.371,
+   "sheet": "sprites/space_chicken_walk.png",
+   "columns": 5,
+   "rows": 5,
+   "cell": 256
+  },
+  {
+   "name": "peck",
+   "frames": 43,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/space_chicken_peck.png",
+   "columns": 7,
+   "rows": 7,
+   "cell": 256
+  },
+  {
+   "name": "flutter",
+   "frames": 36,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/space_chicken_flutter.png",
+   "columns": 6,
+   "rows": 6,
+   "cell": 256
+  }
+ ]
+}

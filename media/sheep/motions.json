@@ -1,0 +1,49 @@
+{
+ "character": "sheep",
+ "motions": [
+  {
+   "name": "idle",
+   "frames": 62,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/sheep_idle.png",
+   "columns": 8,
+   "rows": 8,
+   "cell": 256
+  },
+  {
+   "name": "walk",
+   "frames": 24,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.36,
+   "sheet": "sprites/sheep_walk.png",
+   "columns": 5,
+   "rows": 5,
+   "cell": 256
+  },
+  {
+   "name": "eat",
+   "frames": 62,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/sheep_eat.png",
+   "columns": 8,
+   "rows": 8,
+   "cell": 256
+  },
+  {
+   "name": "jump",
+   "frames": 24,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/sheep_jump.png",
+   "columns": 5,
+   "rows": 5,
+   "cell": 256
+  }
+ ]
+}

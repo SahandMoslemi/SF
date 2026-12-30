@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f1e3343c1826a849b9b6a52dd5d9fa0, type: 3}
+  m_Name: crop_crystal
+  m_EditorClassIdentifier: Assembly-CSharp::SpaceFarm.CropKind
+  stages:
+  - {fileID: 5553361629431176367, guid: e0eac1dfb7a27bc469d5190facd66b92, type: 3}
+  - {fileID: 5553141791382974442, guid: ef6ee73d05bc27c4489e076596a69897, type: 3}
+  - {fileID: 3193632722007471753, guid: 276fa5fbbae866c408266a3556659a0c, type: 3}
+  growSeconds:
+  - 5
+  - 8

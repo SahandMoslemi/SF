@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f1e3343c1826a849b9b6a52dd5d9fa0, type: 3}
+  m_Name: crop_moon
+  m_EditorClassIdentifier: Assembly-CSharp::SpaceFarm.CropKind
+  stages:
+  - {fileID: 147755561521783289, guid: 83115cc7fd56469489e839c87b21670c, type: 3}
+  - {fileID: 9028090938719035898, guid: 0c3398a9e5167144b8cb24d5ee7cc8f4, type: 3}
+  - {fileID: 6288917228925227462, guid: 1cc6dc9ba003a2a42b9e681525f545bf, type: 3}
+  growSeconds:
+  - 5
+  - 8

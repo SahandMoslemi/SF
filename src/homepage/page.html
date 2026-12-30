@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Games</title>
+<link rel="icon" href="/icon/space_farm">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; padding: 40px 16px; color: #5b3d34; font: 17px/1.5 "Arial Rounded MT Bold", "Trebuchet MS", system-ui, sans-serif;
+         background: linear-gradient(#7068b2, #eccde8) fixed; }
+  main { max-width: 620px; margin: auto; }
+  h1 { color: #fff9f0; font-size: 34px; margin-bottom: 20px; }
+  article { display: flex; flex-wrap: wrap; gap: 18px; padding: 22px; margin-bottom: 18px; background: #fff9f0; border: 4px solid #7a5147; border-radius: 28px; }
+  article img { width: 130px; height: 130px; object-fit: contain; background: #bfe6dc; border-radius: 22px; }
+  article div { flex: 1 1 240px; min-width: 0; }
+  h2 { font-size: 25px; line-height: 1.2; margin-bottom: 4px; }
+  .get { display: block; margin-top: 14px; padding: 12px 18px; color: #4b2f27; text-decoration: none; background: #ffcb57; border: 3px solid #7a5147; border-radius: 18px; }
+  .get:hover, .get:focus-visible { background: #ffdb86; }
+  .get b, .get span { display: block; }
+  .get span { font-size: 14px; }
+  .none { margin-top: 12px; color: #80594c; }
+  footer { color: #4a3350; font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>My Games</h1>
+  {{games}}
+  <footer>Android: open the downloaded file. The phone will ask to allow installs from your browser the first time.</footer>
+</main>
+</body>
+</html>

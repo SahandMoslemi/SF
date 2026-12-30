@@ -1,0 +1,82 @@
+{
+ "character": "boy",
+ "motions": [
+  {
+   "name": "idle",
+   "frames": 60,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/boy_idle.png",
+   "columns": 8,
+   "rows": 8,
+   "cell": 256
+  },
+  {
+   "name": "walk",
+   "frames": 24,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.46,
+   "sheet": "sprites/boy_walk.png",
+   "columns": 5,
+   "rows": 5,
+   "cell": 256
+  },
+  {
+   "name": "run",
+   "frames": 15,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 1.28,
+   "sheet": "sprites/boy_run.png",
+   "columns": 4,
+   "rows": 4,
+   "cell": 256
+  },
+  {
+   "name": "wave",
+   "frames": 48,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/boy_wave.png",
+   "columns": 7,
+   "rows": 7,
+   "cell": 256
+  },
+  {
+   "name": "water",
+   "frames": 60,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/boy_water.png",
+   "columns": 8,
+   "rows": 8,
+   "cell": 256
+  },
+  {
+   "name": "harvest",
+   "frames": 53,
+   "fps": 24,
+   "loop": false,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/boy_harvest.png",
+   "columns": 8,
+   "rows": 7,
+   "cell": 256
+  },
+  {
+   "name": "cheer",
+   "frames": 24,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/boy_cheer.png",
+   "columns": 5,
+   "rows": 5,
+   "cell": 256
+  }
+ ]
+}

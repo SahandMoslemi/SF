@@ -1,0 +1,49 @@
+{
+ "character": "lamb",
+ "motions": [
+  {
+   "name": "idle",
+   "frames": 50,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/lamb_idle.png",
+   "columns": 8,
+   "rows": 7,
+   "cell": 256
+  },
+  {
+   "name": "walk",
+   "frames": 19,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.25,
+   "sheet": "sprites/lamb_walk.png",
+   "columns": 5,
+   "rows": 4,
+   "cell": 256
+  },
+  {
+   "name": "eat",
+   "frames": 50,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/lamb_eat.png",
+   "columns": 8,
+   "rows": 7,
+   "cell": 256
+  },
+  {
+   "name": "jump",
+   "frames": 19,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/lamb_jump.png",
+   "columns": 5,
+   "rows": 4,
+   "cell": 256
+  }
+ ]
+}

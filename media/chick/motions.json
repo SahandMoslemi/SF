@@ -1,0 +1,49 @@
+{
+ "character": "chick",
+ "motions": [
+  {
+   "name": "idle",
+   "frames": 43,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/chick_idle.png",
+   "columns": 7,
+   "rows": 7,
+   "cell": 256
+  },
+  {
+   "name": "walk",
+   "frames": 15,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.228,
+   "sheet": "sprites/chick_walk.png",
+   "columns": 4,
+   "rows": 4,
+   "cell": 256
+  },
+  {
+   "name": "peck",
+   "frames": 30,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/chick_peck.png",
+   "columns": 6,
+   "rows": 5,
+   "cell": 256
+  },
+  {
+   "name": "flutter",
+   "frames": 25,
+   "fps": 24,
+   "loop": true,
+   "speed_m_per_s": 0.0,
+   "sheet": "sprites/chick_flutter.png",
+   "columns": 5,
+   "rows": 5,
+   "cell": 256
+  }
+ ]
+}
